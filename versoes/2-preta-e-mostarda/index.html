@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Simplificando Cinema, nova versão</title>
+<meta name="claude:search" content="Proposta de novo visual para o site do Simplificando Cinema, newsletter sobre audiovisual latino-americano. Tem início, textos com página de leitura, curso e sobre. Visual em preto, branco e mostarda, com títulos grandes e listras de claquete. Os corpos dos textos são exemplos em lorem ipsum.">
+<link rel="icon" href="simbolo.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..850&display=swap">
+<style>
+:root{color-scheme:light;--k:#0d0d0d;--y:#f0a92b;--g:#f1efea;--m:#5d5a55;--l:#d8d4cb;--r:#c8102e}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--k);font:400 17px/1.6 Archivo,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:Archivo,Arial,sans-serif;font-stretch:116%;font-weight:780;margin:0;letter-spacing:-.025em;line-height:1.02;text-wrap:balance}
+h1{font-size:clamp(40px,6.3vw,92px)}h2{font-size:clamp(31px,4.4vw,60px)}h3{font-size:21px;line-height:1.2;letter-spacing:-.012em}
+p{margin:0;max-width:64ch}ul,ol{margin:0;padding:0;list-style:none}a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--r);outline-offset:3px}[hidden]{display:none!important}
+.b{padding:clamp(52px,7vw,108px) max(4vw,20px)}.in{max-width:1320px;margin:auto}
+.k{background:var(--k);color:#fff;--m:#b9b5ad;--l:#3a3834}.y{background:var(--y);--m:#3d2c08;--l:#b87c12}.g{background:var(--g)}
+.mute{color:var(--m)}.s{font-size:15px}
+.btn{display:inline-flex;align-items:center;min-height:54px;padding:12px 26px;background:var(--k);color:#fff;font-weight:650;line-height:1.25;text-decoration:none;border-radius:27px}
+.btn:hover{background:#3a3834}.k .btn{background:var(--y);color:var(--k)}.k .btn:hover{background:#ffc45a}
+.fita{height:clamp(20px,2.4vw,34px);background:repeating-linear-gradient(118deg,#0d0d0d 0 44px,#fff 44px 88px)}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:4px 30px;padding:14px max(4vw,20px)}
+header .logo{margin-right:auto;display:block}header .logo img{height:54px;display:block}
+nav a{text-decoration:none;font-weight:600;min-height:44px;display:inline-flex;align-items:center}nav a:hover{text-decoration:underline}
+header nav{display:flex;gap:0 26px}header nav a[aria-current]{box-shadow:inset 0 -4px var(--y)}header .btn{min-height:44px;padding:8px 20px;font-size:16px}
+.st{display:grid;gap:22px;align-content:center;justify-items:start}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) clamp(320px,38vw,560px);gap:clamp(28px,4vw,72px);max-width:1500px;margin:auto;padding:0 max(4vw,20px)}
+.hero .st{padding:clamp(40px,5vw,80px) 0}
+
+
+.ass{display:flex;align-items:center;gap:16px;line-height:1.35}.av{width:92px;height:92px;border-radius:50%;display:block;flex:none;border:3px solid var(--k)}.av.g1{width:clamp(150px,16vw,210px);height:auto;aspect-ratio:1}
+.claq{align-self:center;padding:clamp(56px,7vw,104px) 0 clamp(40px,5vw,72px)}.haste{height:clamp(44px,4.6vw,66px);background:repeating-linear-gradient(118deg,#0d0d0d 0 48px,#fff 48px 96px);border-radius:8px 8px 0 0}.haste:first-child{transform:rotate(-9deg);transform-origin:0 100%;border-radius:8px;margin-bottom:5px}.b2{background:repeating-linear-gradient(62deg,#0d0d0d 0 48px,#fff 48px 96px)}
+.lousa{background:var(--k);color:#fff;padding:26px 28px 30px;border-radius:0 0 12px 12px}.lousa span{display:block;font-size:15px;color:#b9b5ad}.lousa b{font-stretch:116%;font-weight:780;letter-spacing:-.02em;line-height:1.1;font-size:clamp(23px,2.2vw,32px);display:block;margin-top:4px}.lousa>div{display:grid;grid-template-columns:1fr 1fr 1.3fr;margin-top:22px;border-top:2px solid #4a4741}.lousa div p{padding:14px 0 0 16px;border-left:2px solid #4a4741}.lousa div p:first-child{padding-left:0;border:0}.lousa div b{font-size:clamp(28px,3vw,44px);color:var(--y)}
+.lead{font-size:clamp(18px,1.6vw,22px);line-height:1.45}
+.topo{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 32px;margin-bottom:36px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 28px}
+.card{text-decoration:none;display:flex;flex-direction:column;gap:12px}.card:hover h3{text-decoration:underline;text-decoration-thickness:2px}
+.card p{color:var(--m);font-size:16px;line-height:1.5}.card .mute{font-size:15px}
+.capa{aspect-ratio:3/2;display:flex;align-items:flex-end;padding:16px 18px;overflow:hidden;position:relative;font-size:clamp(28px,3.1vw,46px);background:var(--k);color:#fff}
+.capa::before{content:"";position:absolute;inset:0 0 auto;height:22%;background:repeating-linear-gradient(118deg,currentColor 0 30px,transparent 30px 60px)}
+.capa.c1{background:var(--y);color:var(--k)}.capa.c2{background:var(--g);color:var(--k)}.capa.c3{background:var(--r)}
+.capa.c1::before,.capa.c3::before{inset:0 0 0 auto;width:26%;height:auto}.capa.c2::before{inset:auto;right:-16%;top:-32%;width:62%;height:92%;border-radius:50%}
+.lider{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px clamp(28px,4vw,60px);align-items:center;margin-bottom:56px}
+.lider .capa{aspect-ratio:16/10;font-size:clamp(44px,7vw,104px);padding:26px 30px}.lider h3{font-size:clamp(27px,3vw,42px);line-height:1.08}.lider .st{gap:14px}
+.lider p{font-size:18px}
+.frase{font-size:clamp(28px,4.3vw,60px);line-height:1.08;max-width:22ch}
+.duo{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:40px clamp(32px,5vw,88px);align-items:end}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 40px}.tags button{font:600 16px Archivo,Arial,sans-serif;min-height:44px;padding:8px 18px;border:2px solid var(--k);border-radius:22px;background:none;color:var(--k);cursor:pointer}.tags button[aria-pressed=true]{background:var(--k);color:#fff}
+.art h1{font-size:clamp(34px,5vw,68px);max-width:18ch}.art .capa{aspect-ratio:21/9;font-size:clamp(44px,9vw,132px);padding:22px 30px}
+.corpo{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:44px clamp(32px,6vw,100px)}.corpo>div:first-child{display:grid;gap:24px;font-size:19px;line-height:1.65;align-content:start}
+.corpo h2{font-size:28px;margin-top:14px}.corpo blockquote{margin:12px 0;font-size:clamp(25px,2.7vw,36px);line-height:1.15}
+aside{background:var(--y);padding:28px;display:grid;gap:16px;align-self:start;justify-items:start}aside h3{font-size:27px;line-height:1.08}
+.eixos li{font-size:clamp(38px,4.6vw,66px);border-top:2px solid var(--l);padding:.16em 0 .2em;display:flex;align-items:center;gap:.3em}.eixos li::before{content:"";flex:none;width:.95em;height:.52em;background:repeating-linear-gradient(118deg,var(--y) 0 .2em,transparent .2em .4em)}
+.meio{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px clamp(32px,5vw,90px)}
+.ela{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:32px clamp(28px,4vw,64px);align-items:center}
+.nums li{border-top:2px solid var(--k);padding:13px 0}.nums b{display:block;font-stretch:116%;font-weight:780;font-size:clamp(25px,2.4vw,34px);line-height:1.15;letter-spacing:-.02em}
+.learn{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 28px;margin:44px 0}.learn li{border-top:4px solid var(--k);padding-top:16px}.learn h3{margin-bottom:8px}
+.mod{border-top:2px solid var(--k)}.mod:last-child{border-bottom:2px solid var(--k)}
+.mod summary{display:grid;grid-template-columns:minmax(0,1fr) auto 34px;gap:4px 24px;align-items:center;padding:20px 0;cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+.mod summary h3{font-size:clamp(23px,2.9vw,40px);line-height:1.08}.mais{font-size:34px;line-height:1;text-align:right}details[open]>summary .mais{transform:rotate(45deg);transform-origin:70% 50%}.mod summary:hover h3{text-decoration:underline;text-decoration-thickness:3px}
+.aulas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 32px;padding:4px 0 32px}.aulas time{font-weight:700}.aulas h3{margin:2px 0 8px}.aulas p{font-size:16px}
+.bar{display:flex;gap:4px;margin:36px 0 48px}.bar li{flex:var(--m1) 1 0;background:#2a2825;padding:16px 14px;min-height:140px;font-size:15px;line-height:1.35}.bar li:nth-child(2){background:var(--y);color:var(--k)}.bar li:nth-child(3){background:none;border:1px dashed #6b6760}.bar b{display:block;font-size:22px;margin-bottom:6px}
+.inc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 44px}.inc h3{margin-bottom:6px}.inc p{color:var(--m)}
+.price{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:4px;margin:40px 0 28px}.price li{background:var(--g);padding:26px 24px;display:grid;gap:8px;align-content:start}.price b{font-stretch:116%;font-weight:780;font-size:clamp(27px,2.7vw,38px);line-height:1.1;letter-spacing:-.02em;white-space:nowrap}.price li:first-child{background:var(--y);--m:#3d2c08}.price li:first-child b{font-size:clamp(48px,6.4vw,92px)}.price p{font-size:16px;color:var(--m)}
+.act{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px}.act p{flex:1 1 320px}
+.faq details{border-top:2px solid var(--l)}.faq summary{display:grid;grid-template-columns:minmax(0,1fr) 34px;gap:16px;padding:17px 0;font-weight:650;font-size:19px;line-height:1.3;cursor:pointer;list-style:none}.faq p{padding:0 40px 22px 0}
+.hist li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:20px;padding:18px 0;border-top:2px solid var(--l)}.hist b{font-stretch:116%;font-size:24px;line-height:1.2}
+.sub{display:flex;gap:0 26px;overflow-x:auto;padding:0 max(4vw,20px);border-top:1px solid var(--l)}.sub a{flex:none}
+footer{padding:44px max(4vw,20px)}footer .in{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center}footer img{height:62px;display:block}
+.aviso{background:var(--g);padding:9px max(4vw,20px);font-size:15px}
+@media(max-width:1000px){.learn{grid-template-columns:1fr 1fr}.price{grid-template-columns:repeat(3,minmax(0,1fr))}.price li:first-child{grid-column:1/-1}.ela{grid-template-columns:minmax(0,1fr)}.ela .nums{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.cards,.inc,.aulas{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.lider,.duo,.corpo,.meio{grid-template-columns:minmax(0,1fr)}.hero{grid-template-columns:minmax(0,1fr);gap:0}.hero .st{padding:36px 0 30px}.claq{padding:46px 0 40px}}
+@media(max-width:600px){body{font-size:16px}header .logo img{height:46px}header nav{order:3;flex-basis:100%;justify-content:space-between}header .btn{padding:8px 16px}.cards,.inc,.aulas,.learn,.price,.ela,.ela .nums{grid-template-columns:minmax(0,1fr)}.ela .nums{gap:0}.st .btn,.act .btn{width:100%;justify-content:center;text-align:center}.mod summary{grid-template-columns:minmax(0,1fr) 30px}.mod summary .mute{grid-row:2}.bar{flex-direction:column}.bar li{flex:none;min-height:calc(var(--m1)*1.3px + 36px);display:grid;grid-template-columns:86px 1fr;padding:11px 14px}.bar b{font-size:19px}.capa{font-size:38px}.act p{flex-basis:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<p class="aviso" style="max-width:none">Proposta de visual. Os resumos, os textos e a frase da Marina são exemplos em lorem ipsum.</p>
+<header><a class="logo" href="#inicio"><img src="horizontal.svg" alt="Simplificando Cinema"></a><nav aria-label="Principal"><a href="#inicio">Início</a><a href="#textos">Textos</a><a href="#curso">Curso</a><a href="#sobre">Sobre</a></nav><a class="btn" href="https://simplificandocinema.substack.com/">Assinar</a></header>
+<main>
+<div data-view="inicio"><section class="y"><div class="hero"><div class="st"><p>Curso ao vivo, março a maio de 2027</p><h1>Quem decide o que chega à tela?</h1><p class="lead">As regras, o dinheiro e as tecnologias por trás do audiovisual, em dez encontros online.</p><div class="ass"><img class="av" src="marina-perfil.jpg" alt="Marina Rodrigues"><p><b>Marina Rodrigues</b><br>Criadora do Simplificando Cinema</p></div><a class="btn" href="#curso">Conhecer o curso</a><p class="s" data-nota></p></div><div class="claq" role="img" aria-label="Claquete com os dados do curso: dez encontros, 20 horas, início em 2 de março"><div class="haste"></div><div class="haste b2"></div><div class="lousa" aria-hidden="true"><p><span>Curso</span><b>Streaming e políticas públicas do audiovisual</b></p><div><p><span>Encontros</span><b>10</b></p><p><span>Horas</span><b>20</b></p><p><span>Início</span><b>02/03</b></p></div></div></div></div></section><div class="fita"></div>
+<section class="b"><div class="in"><div class="topo"><h2>Textos recentes</h2><a href="#textos">Ver todos os textos</a></div><div id="lider"></div><div class="cards" id="rec"></div></div></section>
+<section class="b k"><div class="in duo"><div class="st"><p class="big frase">“Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod.”</p><p class="mute">Marina Rodrigues (frase de exemplo)</p></div><div class="st"><h3>A newsletter chega toda semana no seu e-mail</h3><p class="mute">Mais de 4 mil pessoas já assinam no Substack.</p><a class="btn" href="https://simplificandocinema.substack.com/">Assinar a newsletter</a></div></div></section></div>
+<div data-view="textos" hidden><section class="b"><div class="in"><h1>Textos</h1><div class="tags" id="tags" role="group" aria-label="Filtrar por tema"></div><div class="cards" id="lista"></div></div></section></div>
+<div data-view="ler" hidden><article class="art"><section class="b" style="padding-bottom:36px"><div class="in st"><p class="mute" id="lmeta"></p><h1 id="ltit"></h1></div></section><div class="big" id="lcapa"></div><section class="b"><div class="in corpo"><div><p style="font-size:23px;line-height:1.45">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p><p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</p><blockquote class="big">Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit.</blockquote><h2>Neque porro quisquam est</h2><p>Qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem.</p><p>At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident.</p><p><a id="lorig">Ler o texto original no Substack</a></p></div><aside><h3>Entenda quem decide o que chega à tela</h3><p>Dez encontros ao vivo com Marina Rodrigues, a partir de março.</p><a class="btn" href="#curso">Conhecer o curso</a></aside></div></section></article><section class="b g"><div class="in"><div class="topo"><h2>Continue lendo</h2></div><div class="cards" id="mais"></div></div></section></div>
+<div data-view="curso" hidden><div class="k"><nav class="sub" aria-label="Seções do curso"><a href="#autora">Quem ministra</a><a href="#programa">Programa</a><a href="#formato">Formato</a><a href="#inscricao">Investimento</a><a href="#duvidas">Dúvidas</a></nav></div>
+<section class="b k"><div class="in meio" style="align-items:center"><div class="st"><p class="mute">Curso livre online de 20 horas, março a maio de 2027</p><h1 style="font-size:clamp(38px,5.4vw,78px)">Entenda quem decide o que chega à tela</h1><p class="lead">Streaming e políticas públicas do audiovisual, em dez encontros ao vivo.</p><a class="btn" data-cta href="https://simplificandocinema.substack.com/">Quero receber os detalhes da turma</a><p class="s mute" data-nota></p></div><ul class="big eixos" aria-label="Temas do curso"><li>SeAC</li><li>FSA</li><li>Streaming</li><li>TV 3.0</li></ul></div></section><div class="fita"></div>
+<section class="b y" id="autora"><div class="in ela"><div class="st"><div class="ass"><img class="av g1" src="marina-perfil.jpg" alt="Marina Rodrigues"><p>Quem ministra</p></div><h2>Marina Rodrigues</h2><p>Idealizadora do Simplificando Cinema, publicação independente que acompanha o mercado e as políticas públicas do audiovisual latino-americano.</p><p id="bio" hidden></p></div><ul class="nums"><li><b>Mais de 4 mil</b>assinantes da newsletter</li><li><b>Mais de 150</b>edições semanais desde 2023</li><li><b>Desde 2019</b>de Simplificando Cinema</li></ul></div></section>
+<section class="b"><div class="in"><h2>O que você vai aprender</h2><ul class="learn"><li><h3>Quem decide e como</h3><p>O papel do MinC, da Ancine, da Condecine e do Fundo Setorial do Audiovisual (FSA).</p></li><li><h3>O que separa cada tela</h3><p>TV por assinatura, streaming e TV 3.0 na economia e na regulação.</p></li><li><h3>Lei em vigor ou proposta?</h3><p>Como interpretar debates legislativos, documentos públicos e um edital real.</p></li><li><h3>Quem sente os efeitos</h3><p>Os impactos para quem produz, trabalha e assiste, no Brasil, no Uruguai e na região.</p></li></ul><p class="lead">Para produtores, profissionais da cultura, estudantes, pesquisadores, jornalistas e curiosos pelo setor. <strong>Não é preciso ter formação jurídica.</strong></p></div></section>
+<section class="b g" id="programa"><div class="in"><div class="topo"><h2>Cinco módulos, dez encontros</h2><p>Terças, das 20h às 22h (Brasília), de 02/03 a 04/05. Calendário previsto.</p></div><div id="mods"></div><div class="act" style="margin-top:36px"><a class="btn" data-cta href="https://simplificandocinema.substack.com/">Quero receber os detalhes da turma</a><p data-nota></p></div></div></section>
+<section class="b k" id="formato"><div class="in"><h2>Duas horas de aula, com espaço para conversa</h2><ol class="bar"><li style="--m1:15"><b>15 min</b>Notícia da semana e retomada</li><li style="--m1:60"><b>60 min</b>Exposição teórica</li><li style="--m1:10"><b>10 min</b>Intervalo</li><li style="--m1:20"><b>20 min</b>Estudo de caso ou leitura orientada</li><li style="--m1:15"><b>15 min</b>Perguntas e debate</li></ol><ul class="inc"><li><h3>Apostila autoral</h3><p>De 60 a 80 páginas em cinco módulos, com fontes oficiais, slides e bibliografia comentada.</p></li><li><h3>Gravações</h3><p>A previsão é que fiquem disponíveis até 90 dias após o encerramento.</p></li><li><h3>Grupo da turma</h3><p>Um espaço para trocar ideias e tirar dúvidas entre as aulas.</p></li></ul></div></section>
+<section class="b" id="inscricao"><div class="in"><h2>Turma fundadora</h2><p class="lead" style="margin-top:18px">Compra única, com os dez encontros, a apostila e as gravações. Não é uma assinatura da newsletter.</p><ul class="price"><li><h3>Pré-venda</h3><b>R$ 390</b><p>De 26/01 a 05/02. São R$ 60 a menos que o valor integral.</p></li><li><h3>Integral</h3><b>R$ 450</b><p>De 11/02 a 19/02</p></li><li><h3>Estudante</h3><b>R$ 270</b><p>40% de desconto, conforme critérios a divulgar</p></li><li><h3>Bolsa integral</h3><b>R$ 0</b><p>Previsão de uma a cada cinco pagantes, com seleção por formulário</p></li></ul><div class="act"><a class="btn" data-cta href="https://simplificandocinema.substack.com/">Quero receber os detalhes da turma</a><p class="s mute">Valores e datas previstos. As condições de pagamento, bolsa e cancelamento serão publicadas aqui antes da abertura das vendas. A realização depende de um número mínimo de inscritos.</p></div></div></section>
+<section class="b g" id="duvidas"><div class="in meio"><h2>Dúvidas frequentes</h2><div class="faq" id="faq"></div></div></section></div>
+<div data-view="sobre" hidden><section class="b y"><div class="in"><div class="st"><h1>Cinema da América Latina, sem complicar</h1><p class="lead">O Simplificando Cinema é uma publicação independente sobre o mercado e as políticas públicas do audiovisual latino-americano. A proposta é olhar para além de Hollywood e aproximar o público das decisões que afetam as obras da região.</p><div class="ass"><img class="av" src="marina-perfil.jpg" alt="Marina Rodrigues"><p><b>Marina Rodrigues</b><br>Idealizadora do projeto</p></div></div></div></section><div class="fita"></div><section class="b"><div class="in meio"><h2>A trajetória</h2><ol class="hist"><li><b>2019</b><p>O projeto nasce como blog.</p></li><li><b>2022</b><p>Estreia o podcast, com um episódio sobre a <a href="https://simplificandocinema.substack.com/p/o-problema-da-concentracao-de-midia-5b3">concentração da mídia no Uruguai</a>.</p></li><li><b>2023</b><p>Sai a <a href="https://simplificandocinema.substack.com/p/simplificando-cinema-01">primeira edição da newsletter semanal</a>, desenvolvida com Angelo Corti.</p></li><li><b>2025</b><p>A newsletter chega à <a href="https://simplificandocinema.substack.com/p/simplificando-cinema-100">edição 100</a>, com mais de 2 mil inscritos na época, segundo a autora.</p></li><li><b>2027</b><p>Primeira turma do curso, prevista para março.</p></li></ol></div></section></div>
+</main>
+<footer class="k"><div class="in"><img src="horizontal-fundo-escuro.svg" alt="Simplificando Cinema"><a href="https://simplificandocinema.substack.com/">Newsletter no Substack</a></div></footer>
+<script>{
+/* ===== PARA PREENCHER ===== campo vazio não aparece na página */
+const BIO='';
+const REGRAS={      // respostas das dúvidas frequentes
+ certificado:'',
+ parcelamento:'',
+ reembolso:'',
+ turmaNaoConfirmada:''};
+const LINKS={       // o botão muda sozinho conforme a data (Brasília)
+ interesse:'',      // formulário de interesse, ex.: Google Forms. Vale assim que for preenchido
+ preVenda:'',espera:'',integral:'',proximaTurma:''};
+const NEWS='https://simplificandocinema.substack.com/';
+const FASES=[ // [início, link, texto do botão, nota]
+['2026-12-01','interesse','Quero ser avisado(a)','Pré-venda prevista de 26/01 a 05/02, por R$ 390.'],
+['2027-01-26','preVenda','Garantir minha vaga por R$ 390','Pré-venda até 05/02. Depois, R$ 450.'],
+['2027-02-06','espera','Quero receber o aviso da abertura','Inscrições regulares de 11/02 a 19/02, por R$ 450.'],
+['2027-02-11','integral','Quero me inscrever','Inscrições por R$ 450 até 19/02.'],
+['2027-02-20','proximaTurma','Quero saber da próxima turma','As inscrições desta turma foram encerradas.']];
+const hoje=new Date(Date.now()-3*36e5).toISOString().slice(0,10);
+const $=i=>document.getElementById(i),todos=(s,f)=>document.querySelectorAll(s).forEach(f);
+const fa=FASES.filter(x=>x[0]<=hoje).pop();
+if(fa){const u=LINKS[fa[1]];
+ todos('[data-cta]',a=>{a.href=u||NEWS;a.textContent=u||fa[1]=='proximaTurma'?fa[2]:'Quero receber os detalhes da turma'});
+ todos('[data-nota]',p=>p.textContent=u||!['preVenda','integral'].includes(fa[1])?fa[3]:'Acompanhe a newsletter para saber da abertura das inscrições.')}
+if(BIO){$('bio').textContent=BIO;$('bio').hidden=false}
+const MODS=[
+['Fundamentos e Lei do SeAC','18 a 24 páginas, entrega em 23/02',[
+['02/03','Mapa das políticas públicas do audiovisual','Cadeia econômica, papel do Estado e da cultura, órgãos e instrumentos, panorama histórico brasileiro.','identificar quem atua nas políticas do audiovisual e como as decisões são estruturadas.'],
+['09/03','Lei do SeAC I: estrutura da TV por assinatura','Contexto histórico e regulatório, cadeia produtiva da TV paga, cotas, conteúdo brasileiro e produção independente.','explicar a lógica regulatória e os elementos fundamentais da lei.'],
+['16/03','Lei do SeAC II: limites e convergência','Transformações da televisão, convergência tecnológica e assimetrias com os serviços pela internet.','ler criticamente os limites da regulação da TV paga diante dos novos modelos.']]],
+['FSA','12 a 16 páginas, entrega em 16/03',[
+['23/03','FSA I: origem e estrutura do financiamento','História do Fundo Setorial do Audiovisual, fontes de recursos, conexão com a Condecine, governança e instrumentos de fomento.','compreender o caminho do financiamento e as instâncias de decisão.'],
+['30/03','FSA II: aplicação dos recursos','Linhas, critérios, produção, distribuição, circulação e análise de um edital real.','interpretar instrumentos de financiamento público. Entender um edital não garante aprovação nele.']]],
+['Regulamentação do streaming','12 a 16 páginas, entrega em 30/03',[
+['06/04','Streaming I: mercado e regulamentação','Modelos de negócio, evolução do debate legislativo, tributação, fomento e obrigações em vigor ou em discussão.','compreender o desenho econômico e regulatório dos serviços de streaming.'],
+['13/04','Streaming II: plataformas, Big Techs e independentes','Plataformização, concentração, trabalho, produção independente, distribuição, circulação e visibilidade.','analisar possíveis impactos das plataformas na cadeia do audiovisual.']]],
+['TV 3.0','12 a 16 páginas, entrega em 13/04',[
+['20/04','TV 3.0 I: tecnologia e fundamentos','Diferenças em relação à TV digital atual, integração entre radiodifusão e internet, consumo e interatividade.','explicar o conceito de TV 3.0 e seus principais desafios.'],
+['27/04','TV 3.0 II: mercado, publicidade e regulação','Dados, publicidade, competição e relações entre plataformas, produtores e emissoras.','analisar possibilidades e tensões do futuro da televisão.']]],
+['América Latina e conclusões','6 a 8 páginas, entrega em 27/04',[
+['04/05','América Latina e perspectivas futuras','Brasil, Uruguai e outros contextos regionais, financiamento, coprodução, integração dos quatro eixos e debate final.','construir uma visão comparada e relacionar as políticas públicas às mudanças de mercado.']]]];
+let n=0;
+$('mods').innerHTML=MODS.map(([m,p,a])=>`<details class="mod"><summary><h3>${m}</h3><span class="mute">${a.length>1?a.length+' encontros, '+a[0][0]+' a '+a.at(-1)[0]:'1 encontro, '+a[0][0]}</span><span class="mais" aria-hidden="true">+</span></summary><ol class="aulas">${a.map(([d,t,c])=>`<li><time>Aula ${++n}, ${d}</time><h3>${t}</h3><p class="mute">${c}</p></li>`).join('')}</ol></details>`).join('');
+const faltam=[['certificado','certificado'],['parcelamento','parcelamento'],['reembolso','cancelamento'],['turmaNaoConfirmada','confirmação da turma']].filter(x=>!REGRAS[x[0]]).map(x=>x[1]);
+const FAQ=[
+['Preciso trabalhar com audiovisual?','Não. A formação também é indicada para estudantes e pessoas de outras áreas interessadas no tema.'],
+['Já trabalho na área. O curso serve para mim?','Sim. Ele aprofunda mecanismos de financiamento, conflitos econômicos e casos concretos.'],
+['E se eu não puder assistir ao vivo?','As aulas serão gravadas. A previsão é que fiquem disponíveis até 90 dias após o encerramento do curso.'],
+['Preciso assinar a newsletter?','A inscrição no curso é uma compra única, separada de qualquer assinatura gratuita ou paga da newsletter. Assinar a newsletter não garante vaga no curso.'],
+['Quem pode pagar o valor de estudante?','O valor previsto é de R$ 270 para estudantes elegíveis. A documentação e as condições serão divulgadas antes da abertura das inscrições.'],
+['Como recebo os links e os materiais?','As orientações de acesso serão enviadas a quem se inscrever antes da primeira aula.'],
+['O curso oferece certificado?',REGRAS.certificado],
+['É possível parcelar?',REGRAS.parcelamento],
+['Posso cancelar minha matrícula?',REGRAS.reembolso],
+['O que acontece se a turma não for confirmada?',REGRAS.turmaNaoConfirmada],
+['Quando saem as regras que faltam ('+faltam.join(', ')+')?',!faltam.length?'':'Elas serão publicadas nesta página antes da abertura das vendas, para você decidir com todas as condições em mãos.']
+].filter(x=>x[1]);
+$('faq').innerHTML=FAQ.map(([q,r])=>`<details><summary>${q}<span class="mais" aria-hidden="true">+</span></summary><p>${r}</p></details>`).join('');
+/* ===== TEXTOS: [data, slug, título, temas, curtidas]. Resumo e corpo ainda são exemplos ===== */
+const P=[
+['2026-12-10','a-pior-regulamentacao-do-streaming','A pior regulamentação do streaming será a nossa?','Streaming',22],
+['2026-11-28','secretario-de-radiodifusao-do-mcom','Secretário de radiodifusão do MCom celebra TV 3.0','TV 3.0',9],
+['2026-11-21','globo-contrata-ex-presidente-da-abert','Globo contrata ex-presidente da Abert e mostra força competitiva para a TV 3.0','TV 3.0,Mercado',5],
+['2026-11-20','a-crise-do-modelo-de-deducao-fiscal','A crise do modelo de dedução fiscal das Film Commissions','Financiamento,Mercado',12],
+['2026-11-14','plataformas-de-streaming-buscam-validacao','Plataformas de streaming buscam validação como TV online','Streaming,Mercado',14],
+['2026-11-07','nordeste-aposta-em-alternativas-para','Nordeste aposta em alternativas para driblar baixos recursos do FSA','Financiamento',13],
+['2026-11-01','o-que-esperar-do-lula-4-para-o-streaming','O que esperar do Lula 4 para o streaming','Streaming,Políticas públicas',14],
+['2026-10-17','conselheiro-da-anatel-admite-que','Conselheiro da Anatel admite que SVA e SeAC são a mesma coisa','SeAC',7],
+['2026-10-12','pl-de-extincao-da-ancine-quer-repetir','PL de extinção da Ancine quer repetir modelo imposto ao INCAA argentino','Políticas públicas',29],
+['2026-10-08','o-que-o-legado-do-lula-na-politica','O que o legado do Lula na política audiovisual pode nos ensinar para o futuro','Políticas públicas',38],
+['2026-10-03','aspac-divulga-carta-aberta-sobre','Aspac divulga carta aberta sobre futuro da política audiovisual','Políticas públicas,Streaming',9],
+['2026-09-26','lula-quer-transformar-cultura-em','Lula quer transformar cultura em política de Estado','Políticas públicas',21],
+['2026-09-19','siaesp-denuncia-cotas-regionais-do','SIAESP denuncia cotas regionais do FSA e dá show de elitismo no audiovisual','Financiamento',20],
+['2026-09-17','uma-revindicacao-audiovisual-sem','Uma revindicação audiovisual sem nomes','Políticas públicas',26],
+['2026-09-05','entidades-do-audiovisual-se-unem','Entidades do audiovisual se unem para evitar corte nos recursos para SPCine','Financiamento',8],
+['2026-09-04','donald-trump-vira-primeiro-presidente','Donald Trump vira primeiro presidente dos EUA a defender abertamente uma Lei do Audiovisual','Políticas públicas',13],
+['2026-08-30','tv-cultura-promove-encontro-sobre','TV Cultura promove encontro sobre a TV 3.0 para setor independente','TV 3.0',12],
+['2026-08-28','a-espera-de-um-milagre','À espera de um milagre','Mercado',14],
+['2026-08-22','tv-30-e-destaque-em-evento-sobre','TV 3.0 é destaque em evento sobre mídia e tecnologia','TV 3.0',8],
+['2026-08-20','o-que-vai-significar-chamar-de-industria','O que vai significar chamar de indústria audiovisual brasileira','Mercado,Políticas públicas',17],
+['2026-08-08','conselho-de-comunicacao-social-recomenda','Conselho de Comunicação Social recomenda regulamentação do streaming','Streaming,Políticas públicas',11],
+['2026-08-07','a-ausencia-proposital-do-debate-de','A ausência proposital do debate de um marco regulatório de mídia','Políticas públicas',41],
+['2026-08-01','fusao-entre-paramount-e-warner-e','Fusão entre Paramount e Warner é concluída pelo Cade em meio a incerteza nos EUA','Mercado',23],
+['2026-07-31','as-emissoras-online-estao-dominando','As emissoras online estão dominando audiências inventadas','Mercado',61]];
+const L=['Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.','Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.','Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore.'];
+const dia=d=>d.slice(8)+'/'+d.slice(5,7)+'/'+d.slice(0,4),tema=p=>p[3].split(',')[0];
+const NOME={'Políticas públicas':'Política','Financiamento':'Fomento'};
+const capa=p=>`<div class="capa big c${P.indexOf(p)%4}" aria-hidden="true"><span>${NOME[tema(p)]||tema(p)}</span></div>`;
+const card=p=>`<a class="card" href="#ler-${p[1]}">${capa(p)}<span class="mute">${tema(p)}, ${dia(p[0])}</span><h3>${p[2]}</h3><p>${L[P.indexOf(p)%3]}</p></a>`;
+$('lider').innerHTML=`<a class="card lider" href="#ler-${P[0][1]}">${capa(P[0])}<div class="st"><span class="mute">${tema(P[0])}, ${dia(P[0][0])}</span><h3>${P[0][2]}</h3><p>${L[0]} ${L[1]}</p></div></a>`;
+$('rec').innerHTML=P.slice(1,4).map(card).join('');
+const T=['Todos','Streaming','TV 3.0','SeAC','Financiamento','Políticas públicas','Mercado'];
+const filtra=t=>{$('lista').innerHTML=P.filter(p=>t=='Todos'||p[3].split(',').includes(t)).map(card).join('');for(const b of $('tags').children)b.setAttribute('aria-pressed',b.textContent==t)};
+$('tags').innerHTML=T.map(t=>`<button type="button">${t}</button>`).join('');
+$('tags').onclick=e=>{if(e.target.matches('button'))filtra(e.target.textContent)};filtra('Todos');
+const vai=()=>{const h=location.hash.slice(1)||'inicio',p=P.find(x=>'ler-'+x[1]==h),alvo=$(h);
+ if(p){$('lmeta').textContent=tema(p)+', '+dia(p[0])+', texto de exemplo';$('ltit').textContent=p[2];$('lcapa').innerHTML=capa(p);$('lorig').href=NEWS+'p/'+p[1];$('mais').innerHTML=P.filter(x=>x!=p).sort((a,b)=>(tema(b)==tema(p))-(tema(a)==tema(p))).slice(0,3).map(card).join('')}
+ const v=document.querySelector(`[data-view="${p?'ler':CSS.escape(h)}"]`)||alvo?.closest('[data-view]')||document.querySelector('[data-view]');
+ todos('[data-view]',x=>x.hidden=x!==v);
+ const at=p?'textos':v.dataset.view;todos('header nav a',a=>a.hash=='#'+at?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ alvo&&v.contains(alvo)?alvo.scrollIntoView():scrollTo({top:0,behavior:'instant'})};
+addEventListener('hashchange',vai);vai();
+}</script></body></html>
